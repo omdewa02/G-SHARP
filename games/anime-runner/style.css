@@ -1,0 +1,2 @@
+body{font-family: monospace; background:#113; color:#eef; text-align:center}
+canvas{background:linear-gradient(#9ad,#58a); display:block; margin:10px auto; image-rendering: pixelated; border:3px solid #224}
